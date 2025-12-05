@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990788519102",
+    "project_id": "myapp-390ad",
+    "storage_bucket": "myapp-390ad.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990788519102:android:4ca879a4aabfec2da6caef",
+        "android_client_info": {
+          "package_name": "com.example.my_appp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-r7fU9c8m68WJVGu6iIQQIRC4xo-mR7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
